@@ -2,6 +2,8 @@
 
 I build tools for the messy parts of operations. What happens when two ledgers disagree? Which rows broke a report? Did an API return the response we promised? These projects show how I work through those questions with Python, SQL and small, reproducible tests.
 
+![From messy records to useful answers Follow a business question through a small reproducible example, then inspect its code and tests. Data quality   /   Ledger reconciliation   /   Workforce analytics](assets/project-illustration.jpg)
+
 ## Selected projects
 
 | Project | What to look for |
