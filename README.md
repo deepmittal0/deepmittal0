@@ -1,16 +1,18 @@
-## Hi there 👋
+![Deep Mittal — Data analysis, operations and quality engineering](assets/profile-banner.png)
 
-<!--
-**deepmittal0/deepmittal0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for the messy parts of operations. What happens when two ledgers disagree? Which rows broke a report? Did an API return the response we promised? These projects show how I work through those questions with Python, SQL and small, reproducible tests.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What to look for |
+| --- | --- |
+| [Fund Ledger Reconciliation](https://github.com/deepmittal0/fund-ledger-reconciliation) | Follow a transaction across two ledgers and see how missing entries and amount mismatches surface. |
+| [Data Quality Scorecard](https://github.com/deepmittal0/data-quality-scorecard) | Trace a quality score back to the source rows and validation rules that produced it. |
+| [Workforce Attrition](https://github.com/deepmittal0/workforce-attrition) | Explore how department-level rates change the story behind an overall headcount figure. |
+| [API Regression Suite](https://github.com/deepmittal0/api-regression-suite-with-quality-gates/pull/1) | See a local HTTP test catch a route that returns a server error instead of the expected response. |
+
+### Watch a project in action
+
+[Ledger reconciliation demo](https://github.com/deepmittal0/fund-ledger-reconciliation/blob/project-improvements/example/walkthrough.mp4) · [Data quality demo](https://github.com/deepmittal0/data-quality-scorecard/blob/project-improvements/example/walkthrough.mp4)
+
+[Browse all repositories →](https://github.com/deepmittal0?tab=repositories)
