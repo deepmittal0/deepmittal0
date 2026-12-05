@@ -1,4 +1,7 @@
-<a href="https://github.com/deepmittal0?tab=repositories"><img src="./assets/terminal.svg" width="100%" alt="Deep Mittal · Bengaluru · Python, SQL, Excel and Power BI · Open to early-career data and operations roles"/></a>
+<a href="https://github.com/deepmittal0?tab=repositories"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg"/>
+  <img src="./assets/terminal.svg" width="100%" alt="Deep Mittal · I use Python and SQL to find broken records, explain exceptions, and turn operational data into decisions. Bengaluru, India · itsdeepmittal@gmail.com · Open to early-career roles."/>
+</picture></a>
 
 <p align="center">
 <a href="https://github.com/deepmittal0?tab=repositories"><img alt="Projects" src="https://img.shields.io/badge/Projects-161b22?style=for-the-badge&amp;logo=github&amp;logoColor=7ee787"/></a>
