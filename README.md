@@ -1,33 +1,40 @@
-<a href="https://github.com/deepmittal0?tab=repositories"><picture>
+<picture>
   <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg"/>
-  <img src="./assets/terminal.svg" width="100%" alt="Deep Mittal · I use Python and SQL to find broken records, explain exceptions, and turn operational data into decisions. Bengaluru, India · itsdeepmittal@gmail.com · Open to early-career roles."/>
-</picture></a>
+  <img src="./assets/terminal.svg" width="100%" alt="Deep Mittal — Data, Operations and AI portfolio"/>
+</picture>
 
 <p align="center">
-<a href="https://github.com/deepmittal0?tab=repositories"><img alt="Projects" src="https://img.shields.io/badge/Projects-161b22?style=for-the-badge&amp;logo=github&amp;logoColor=7ee787"/></a>
-<a href="https://www.linkedin.com/in/deepmittal0/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge"/></a>
-<a href="mailto:itsdeepmittal@gmail.com"><img alt="Email Deep" src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&amp;logo=gmail&amp;logoColor=7ee787"/></a>
+<a href="https://github.com/deepmittal0?tab=repositories"><img alt="Projects" src="https://img.shields.io/badge/projects-161b22?style=for-the-badge&logo=github&logoColor=7ee787"/></a>
+<a href="https://www.linkedin.com/in/deepmittal0/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-161b22?style=for-the-badge&logo=linkedin&logoColor=7ee787"/></a>
+<a href="mailto:itsdeepmittal@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-161b22?style=for-the-badge&logo=gmail&logoColor=7ee787"/></a>
 </p>
+
+### `$ whoami`
+
+I'm Deep Mittal. I turn messy records into clear decisions, repetitive workflows into automation, and interesting problems into practical software. I'm building projects at the intersection of data, business operations, AI and quality engineering.
+
+**India · Open to opportunities in Bengaluru and Gurugram · [Email](mailto:itsdeepmittal@gmail.com)**
 
 ### `$ ls ~/projects/featured`
 
-- `Finance & operations` [Fund Ledger Reconciliation](https://github.com/deepmittal0/fund-ledger-reconciliation)
-- `Data quality` [Data Quality Scorecard](https://github.com/deepmittal0/data-quality-scorecard)
-- `Quality engineering` [API Regression Suite](https://github.com/deepmittal0/api-regression-suite-with-quality-gates)
-- `Data / AI` [Enterprise RAG Knowledge Assistant](https://github.com/deepmittal0/enterprise-rag-knowledge-assistant)
-- `Cloud / DevOps` [ObservaStack](https://github.com/deepmittal0/observastack)
-- `Receivables` [Collexa](https://github.com/deepmittal0/collexa)
+| Domain | Project |
+| --- | --- |
+| Finance and operations | [Fund Ledger Reconciliation](https://github.com/deepmittal0/fund-ledger-reconciliation) |
+| Data quality | [Data Quality Scorecard](https://github.com/deepmittal0/data-quality-scorecard) |
+| QA | [API Regression Suite](https://github.com/deepmittal0/api-regression-suite-with-quality-gates) |
+| AI | [Enterprise RAG Knowledge Assistant](https://github.com/deepmittal0/enterprise-rag-knowledge-assistant) |
+| Cloud and DevOps | [ObservaStack](https://github.com/deepmittal0/observastack) |
+| Receivables | [Collexa](https://github.com/deepmittal0/collexa) |
 
-<sub>↳ <a href="https://github.com/deepmittal0?tab=repositories">Browse all repositories →</a></sub>
+<sub>Projects are at different stages of development. [Explore all repositories](https://github.com/deepmittal0?tab=repositories).</sub>
 
-### `$ cat ~/work/field-notes`
+### `$ cat ~/toolkit`
 
 ```text
-Ledger reconciliation    Check key uniqueness before pairing two extracts.
-Data quality             Keep the source row and rule with every reported issue.
-API testing              Compare observed HTTP status with the route contract.
+Data        Python · SQL · Analytics
+Engineering Git · APIs · Testing
+Operations  Reconciliation · Process improvement
+Interests   AI · Cloud · Workflow automation
 ```
 
-[Inspect the duplicate-key fix and its regression test](https://github.com/deepmittal0/fund-ledger-reconciliation/pull/1/files)
-
-<p align="center"><a href="mailto:itsdeepmittal@gmail.com"><code>$ contact deep</code></a><br/><sub>Open to early-career roles in Bengaluru</sub></p>
+<p align="center"><a href="mailto:itsdeepmittal@gmail.com"><code>$ contact deep</code></a><br/><sub>Let's build something useful.</sub></p>
