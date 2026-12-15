@@ -139,4 +139,4 @@ Open to early-career opportunities in data, operations, QA and applied AI.
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/ashzaeen-layout/footer-m-dark.svg"><source media="(max-width: 760px)" srcset="assets/ashzaeen-layout/footer-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/footer-dark.svg"><img src="assets/ashzaeen-layout/footer-light.svg" alt="Built in Bengaluru. Always iterating." width="100%"/></picture>
 
-<p align="center"><sub>Profile layout and Pip animation by <a href="https://github.com/ashzaeen">Ashzaeen Fatmi Khan</a>, used with permission. Content adapted for Deep Mittal.</sub></p>
+<!-- Profile layout and Pip animation by Ashzaeen Fatmi Khan (https://github.com/ashzaeen), used with permission. Content adapted for Deep Mittal. -->
