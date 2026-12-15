@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-<a href="https://deepmittal.buffstrawberry32.chatgpt.site/">
+<a href="https://deepmittal.netlify.app/">
 <picture>
   <source media="(max-width: 699px)" srcset="assets/profile-type/projects-mobile.svg">
   <img src="assets/profile-type/projects-dark.svg" width="100%" alt="Voiceback, Data Quality Scorecard, Fund Ledger Reconciliation and ObservaStack. Open the project desk or follow the individual repository links below.">
@@ -49,7 +49,7 @@
 </p>
 
 <p align="center">
-<a href="https://deepmittal.buffstrawberry32.chatgpt.site/">
+<a href="https://deepmittal.netlify.app/">
 <picture>
   <source media="(max-width: 699px)" srcset="assets/profile-type/desk-mobile.svg">
   <img src="assets/profile-type/desk-dark.svg" width="100%" alt="Portfolio and notes on what I build. Visit the project desk.">
@@ -57,4 +57,4 @@
 </a>
 </p>
 
-<p align="center"><a href="https://deepmittal.buffstrawberry32.chatgpt.site/"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/deepmittal0/">LinkedIn</a> · <a href="mailto:itsdeepmittal@gmail.com">Email</a> · <a href="https://github.com/deepmittal0?tab=repositories">All repositories</a></p>
+<p align="center"><a href="https://deepmittal.netlify.app/"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/deepmittal0/">LinkedIn</a> · <a href="mailto:itsdeepmittal@gmail.com">Email</a> · <a href="https://github.com/deepmittal0?tab=repositories">All repositories</a></p>
