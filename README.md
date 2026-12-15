@@ -57,4 +57,4 @@
 </a>
 </p>
 
-<p align="center"><a href="https://deepmittal.buffstrawberry32.chatgpt.site/"><b>Project Desk</b></a> · <a href="https://www.linkedin.com/in/deepmittal0/">LinkedIn</a> · <a href="https://github.com/deepmittal0?tab=repositories">All repositories</a></p>
+<p align="center"><a href="https://deepmittal.buffstrawberry32.chatgpt.site/"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/deepmittal0/">LinkedIn</a> · <a href="mailto:itsdeepmittal@gmail.com">Email</a> · <a href="https://github.com/deepmittal0?tab=repositories">All repositories</a></p>
