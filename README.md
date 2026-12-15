@@ -14,8 +14,8 @@
 
 <p align="center">
 <picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-type/workflow-mobile.svg">
-  <img src="assets/profile-type/workflow-dark.svg" width="100%" alt="Trace the workflow. Define a measurable check. Validate exceptions. Document decisions and what remains open.">
+  <source media="(max-width: 699px)" srcset="assets/profile-motion/workflow-mobile.svg">
+  <img src="assets/profile-motion/workflow-dark.svg" width="100%" alt="Trace the workflow. Define a measurable check. Validate exceptions. Document decisions and what remains open.">
 </picture>
 </p>
 
