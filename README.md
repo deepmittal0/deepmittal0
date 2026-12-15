@@ -1,60 +1,47 @@
-<p align="center">
-<picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-type/hero-mobile.svg">
-  <img src="assets/profile-type/hero-dark.svg" width="100%" alt="Data and operations analyst and software builder. SQL, Python and Excel. Creator of Voiceback, an offline consent-first captioning prototype. Bengaluru, India. The animated grid is decorative.">
-</picture>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/hero-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/hero-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/hero-dark.svg"><img src="assets/signal-orbit/hero-light.svg" alt="Deep Mittal. Bengaluru, India. Data and operations analyst and software builder. SQL, Python and Excel. Animated carousel of six projects, also linked below." width="100%"></picture></p>
 
-<p align="center">
-<picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-type/impact-mobile.svg">
-  <img src="assets/profile-type/impact-dark.svg" width="100%" alt="At Sagility I tracked turnaround, accuracy and productivity. Voiceback keeps caption confirmation with the speaker. My data quality and reconciliation demos surface exceptions.">
-</picture>
-</p>
+<p align="center"><a href="https://deepmittal.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/button-0-dark.svg"><img src="assets/signal-orbit/button-0-light.svg" alt="Portfolio" width="132"></picture></a> <a href="mailto:itsdeepmittal@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/button-1-dark.svg"><img src="assets/signal-orbit/button-1-light.svg" alt="Email Deep" width="132"></picture></a> <a href="https://www.linkedin.com/in/deepmittal0/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/button-2-dark.svg"><img src="assets/signal-orbit/button-2-light.svg" alt="LinkedIn" width="132"></picture></a> <a href="https://github.com/deepmittal0?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/button-3-dark.svg"><img src="assets/signal-orbit/button-3-light.svg" alt="All repositories" width="132"></picture></a></p>
 
-<p align="center">
-<picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-motion/workflow-mobile.svg">
-  <img src="assets/profile-motion/workflow-dark.svg" width="100%" alt="Trace the workflow. Define a measurable check. Validate exceptions. Document decisions and what remains open.">
-</picture>
-</p>
+I’m Deep Mittal. I work on the gap between what a process is supposed to do and what its data says actually happened. That can mean tracing a late queue, flagging a mismatched transaction, or building **Voiceback**, a captioning prototype that puts the speaker in control of what gets shared.
 
-<p align="center">
-<a href="https://deepmittal.netlify.app/">
-<picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-type/projects-mobile.svg">
-  <img src="assets/profile-type/projects-dark.svg" width="100%" alt="Voiceback, Data Quality Scorecard, Fund Ledger Reconciliation and ObservaStack. Open the project desk or follow the individual repository links below.">
-</picture>
-</a>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/day-night-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/day-night-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/day-night-dark.svg"><img src="assets/signal-orbit/day-night-light.svg" alt="Day shift / After hours. Day shift: I turn operational data into clearer queues, checks and reports. After hours: I build offline-first prototypes and small tools that make repeat work easier." width="100%"></picture></p>
 
-<p align="center">
-<a href="https://github.com/deepmittal0/voiceback">Voiceback</a> · <a href="https://github.com/deepmittal0/data-quality-scorecard">Data Quality Scorecard</a> · <a href="https://github.com/deepmittal0/fund-ledger-reconciliation">Fund Ledger Reconciliation</a> · <a href="https://github.com/deepmittal0/observastack">ObservaStack</a>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/divider-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/divider-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/divider-dark.svg"><img src="assets/signal-orbit/divider-light.svg" alt="" width="100%"></picture></p>
 
-<p align="center">
-<picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-type/experience-mobile.svg">
-  <img src="assets/profile-type/experience-dark.svg" width="100%" alt="Sagility India: healthcare operations reporting and exception tracking. Shree Shyam Builders: buyer enquiry tracking. BCA and BBA graduate.">
-</picture>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/highlights-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/highlights-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/highlights-dark.svg"><img src="assets/signal-orbit/highlights-light.svg" alt="Selected milestones. Voiceback v0.3: Released an Android demo and documented what still needs device testing. Sagility: Tracked turnaround, accuracy and productivity; logged exceptions for review. Analytics simulations: Completed Deloitte Australia Data Analytics and PNC Banking simulations on Forage." width="100%"></picture></p>
 
-<p align="center">
-<a href="https://www.linkedin.com/in/deepmittal0/">
-<picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-type/connect-mobile.svg">
-  <img src="assets/profile-type/connect-dark.svg" width="100%" alt="Find Deep Mittal on LinkedIn. Open to early-career roles in analytics, operations, QA and applied AI.">
-</picture>
-</a>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/divider-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/divider-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/divider-dark.svg"><img src="assets/signal-orbit/divider-light.svg" alt="" width="100%"></picture></p>
 
-<p align="center">
-<a href="https://deepmittal.netlify.app/">
-<picture>
-  <source media="(max-width: 699px)" srcset="assets/profile-type/desk-mobile.svg">
-  <img src="assets/profile-type/desk-dark.svg" width="100%" alt="Portfolio and notes on what I build. Visit the project desk.">
-</picture>
-</a>
-</p>
+## Favourite builds
 
-<p align="center"><a href="https://deepmittal.netlify.app/"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/deepmittal0/">LinkedIn</a> · <a href="mailto:itsdeepmittal@gmail.com">Email</a> · <a href="https://github.com/deepmittal0?tab=repositories">All repositories</a></p>
+Four projects that show how I approach accessibility, data checks and operational reliability.
+
+<p align="center"><a href="https://github.com/deepmittal0/voiceback"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/build-1-dark.svg"><img src="assets/signal-orbit/build-1-light.svg" alt="Voiceback: The speaker approves a caption before it is shared." width="420"></picture></a> <a href="https://github.com/deepmittal0/data-quality-scorecard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/build-2-dark.svg"><img src="assets/signal-orbit/build-2-light.svg" alt="Data Quality Scorecard: Flags missing values, duplicates and malformed records." width="420"></picture></a></p>
+
+<p align="center"><a href="https://github.com/deepmittal0/fund-ledger-reconciliation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/build-3-dark.svg"><img src="assets/signal-orbit/build-3-light.svg" alt="Fund Ledger Reconciliation: Matches transaction IDs and reports missing entries or amount differences." width="420"></picture></a> <a href="https://github.com/deepmittal0/observastack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/build-4-dark.svg"><img src="assets/signal-orbit/build-4-light.svg" alt="ObservaStack: Compares p95 service latency against its target." width="420"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/divider-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/divider-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/divider-dark.svg"><img src="assets/signal-orbit/divider-light.svg" alt="" width="100%"></picture></p>
+
+## Workshop
+
+Smaller builds, experiments, and walkthroughs. Each card opens the project.
+
+<p align="center"><a href="https://github.com/deepmittal0/api-regression-suite-with-quality-gates"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/build-5-dark.svg"><img src="assets/signal-orbit/build-5-light.svg" alt="API Regression Suite: Checks expected HTTP statuses and flags failing routes." width="420"></picture></a> <a href="https://deepmittal.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/build-6-dark.svg"><img src="assets/signal-orbit/build-6-light.svg" alt="Project Desk: A window into my data, operations and software projects." width="420"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/divider-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/divider-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/divider-dark.svg"><img src="assets/signal-orbit/divider-light.svg" alt="" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/toolbox-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/toolbox-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/toolbox-dark.svg"><img src="assets/signal-orbit/toolbox-light.svg" alt="Toolbox. Data: SQL, Python, pandas, Excel and Power BI. Quality: Regression checks, validation rules and reproducible examples. Software: Git, GitHub Actions, progressive web apps and offline-first design." width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/divider-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/divider-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/divider-dark.svg"><img src="assets/signal-orbit/divider-light.svg" alt="" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/timeline-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/timeline-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/timeline-dark.svg"><img src="assets/signal-orbit/timeline-light.svg" alt="Timeline. Aug–Oct 2025: Shree Shyam Builders: tracked buyer inquiries and flagged missing records. Apr 2026: Completed my BCA at Presidency College, Bengaluru. Jul–Sep 2026: Sagility India: healthcare workflow reporting and exception tracking. Dec 2026: Released the Voiceback v0.3 prototype." width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/divider-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/divider-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/divider-dark.svg"><img src="assets/signal-orbit/divider-light.svg" alt="" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/off-clock-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/off-clock-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/off-clock-dark.svg"><img src="assets/signal-orbit/off-clock-light.svg" alt="Off the clock. Fiction: Short speculative stories about ordinary technology and unexpected consequences. Experiments: Sketching interfaces, building practical prototypes and testing what actually works." width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/signal-orbit/divider-m-dark.svg"><source media="(max-width: 700px)" srcset="assets/signal-orbit/divider-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/signal-orbit/divider-dark.svg"><img src="assets/signal-orbit/divider-light.svg" alt="" width="100%"></picture></p>
+
+<p align="center"><b>Open to early-career roles in analytics, operations, QA and applied AI.</b><br><a href="https://deepmittal.netlify.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/deepmittal0/">LinkedIn</a> · <a href="mailto:itsdeepmittal@gmail.com">Email</a> · <a href="https://github.com/deepmittal0?tab=repositories">Repositories</a></p>
+
+<p align="center"><a href="https://github.com/ashzaeen">Profile layout inspiration: Ashzaeen Fatmi Khan</a></p>
