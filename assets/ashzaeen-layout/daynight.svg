@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="t d">
-<title id="t">Day shift and after hours</title><desc id="d">A 24-hour dial split between a sun and a moon. Day shift: Web Developer,  of IT. Research Assistant, Robotic Vision Lab. Undergraduate Representative, UTA CSE Student Advisory Council. After hours: wandering places from  Falls to the Rocky Mountains, writing things that don't fit on a résumé, and worldbuilding, fluent in  and shaky on Earth.</desc>
+<title id="t">Deep Mittal: operations and data by day; writing, sketching and prototyping after hours.</title><desc id="d"></desc>
 <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7f1e3"/><stop offset="0.3" stop-color="#ece2c8"/><stop offset="0.42" stop-color="#e3c995"/><stop offset="0.485" stop-color="#8a6478"/><stop offset="0.55" stop-color="#232a5c"/><stop offset="0.66" stop-color="#0b0e2a"/><stop offset="1" stop-color="#04050e"/></linearGradient><radialGradient id="sunG" cx=".62" cy=".5" r=".75"><stop offset="0" stop-color="#fff6cf"/><stop offset=".55" stop-color="#f6d77a"/><stop offset="1" stop-color="#e2a93a"/></radialGradient>
 <linearGradient id="moonG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2150"/><stop offset="1" stop-color="#070a1e"/></linearGradient>
 <mask id="cres"><rect x="521.44" y="150" width="80" height="80" fill="#fff"/><circle cx="572" cy="185.2" r="18.24" fill="#000"/></mask>
@@ -9,23 +9,23 @@
 <rect x=".75" y=".75" width="998.5" height="378.5" rx="19.25" fill="none" stroke="#c4a050" stroke-opacity=".45" stroke-width="1.5"/>
 <text class="serif" x="52" y="68" font-size="38" font-weight="600" fill="#2a1e0e">Day shift</text><rect x="52" y="100" width="50" height="50" rx="14" fill="#e2d7ba" stroke="#b8913f" stroke-opacity=".45"/>
 <g transform="translate(65,113)" fill="none" stroke="#4a3410" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></g>
-<text class="serif" x="118" y="122" font-size="24" font-weight="600" fill="#2a1e0e">Web Developer</text>
-<text class="serif" x="118" y="145" font-size="17" font-weight="500" fill="#6b5836"> of IT</text><rect x="52" y="186" width="50" height="50" rx="14" fill="#e2d7ba" stroke="#b8913f" stroke-opacity=".45"/>
+<text class="serif" x="118" y="122" font-size="24" font-weight="600" fill="#2a1e0e">Operations reporting</text>
+<text class="serif" x="118" y="145" font-size="17" font-weight="500" fill="#6b5836">Sagility India</text><rect x="52" y="186" width="50" height="50" rx="14" fill="#e2d7ba" stroke="#b8913f" stroke-opacity=".45"/>
 <g transform="translate(65,199)" fill="none" stroke="#4a3410" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></g>
-<text class="serif" x="118" y="208" font-size="24" font-weight="600" fill="#2a1e0e">Research Assistant</text>
-<text class="serif" x="118" y="231" font-size="17" font-weight="500" fill="#6b5836">Robotic Vision Lab</text><rect x="52" y="272" width="50" height="50" rx="14" fill="#e2d7ba" stroke="#b8913f" stroke-opacity=".45"/>
+<text class="serif" x="118" y="208" font-size="24" font-weight="600" fill="#2a1e0e">Data quality</text>
+<text class="serif" x="118" y="231" font-size="17" font-weight="500" fill="#6b5836">SQL, Python and Excel</text><rect x="52" y="272" width="50" height="50" rx="14" fill="#e2d7ba" stroke="#b8913f" stroke-opacity=".45"/>
 <g transform="translate(65,285)" fill="none" stroke="#4a3410" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g>
-<text class="serif" x="118" y="294" font-size="21" font-weight="600" fill="#2a1e0e">Undergraduate Representative</text>
-<text class="serif" x="118" y="317" font-size="17" font-weight="500" fill="#6b5836">UTA CSE Student Advisory Council</text><text class="serif" x="648" y="68" font-size="38" font-weight="600" fill="#f3efe6">After hours</text><rect x="648" y="100" width="50" height="50" rx="14" fill="#121741" stroke="#c4a050" stroke-opacity=".45"/>
+<text class="serif" x="118" y="294" font-size="21" font-weight="600" fill="#2a1e0e">Software prototyping</text>
+<text class="serif" x="118" y="317" font-size="17" font-weight="500" fill="#6b5836">Voiceback</text><text class="serif" x="648" y="68" font-size="38" font-weight="600" fill="#f3efe6">After hours</text><rect x="648" y="100" width="50" height="50" rx="14" fill="#121741" stroke="#c4a050" stroke-opacity=".45"/>
 <g transform="translate(661,113)" fill="none" stroke="#f1d98a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></g>
-<text class="serif" x="714" y="122" font-size="24" font-weight="600" fill="#f3efe6">Wandering places</text>
-<text class="serif" x="714" y="145" font-size="17" font-weight="500" fill="#b4b3c9"> Falls to Rocky Mountains</text><rect x="648" y="186" width="50" height="50" rx="14" fill="#121741" stroke="#c4a050" stroke-opacity=".45"/>
+<text class="serif" x="714" y="122" font-size="24" font-weight="600" fill="#f3efe6">Writing</text>
+<text class="serif" x="714" y="145" font-size="17" font-weight="500" fill="#b4b3c9">Near-future fiction</text><rect x="648" y="186" width="50" height="50" rx="14" fill="#121741" stroke="#c4a050" stroke-opacity=".45"/>
 <g transform="translate(661,199)" fill="none" stroke="#f1d98a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></g>
-<text class="serif" x="714" y="208" font-size="24" font-weight="600" fill="#f3efe6">Writing</text>
-<text class="serif" x="714" y="231" font-size="17" font-weight="500" fill="#b4b3c9">things that don't fit on a résumé</text><rect x="648" y="272" width="50" height="50" rx="14" fill="#121741" stroke="#c4a050" stroke-opacity=".45"/>
+<text class="serif" x="714" y="208" font-size="24" font-weight="600" fill="#f3efe6">Sketching interfaces</text>
+<text class="serif" x="714" y="231" font-size="17" font-weight="500" fill="#b4b3c9">Small experiments in design</text><rect x="648" y="272" width="50" height="50" rx="14" fill="#121741" stroke="#c4a050" stroke-opacity=".45"/>
 <g transform="translate(661,285)" fill="none" stroke="#f1d98a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8h4v3h2V8h6v3h2V8h4v13z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></g>
-<text class="serif" x="714" y="294" font-size="24" font-weight="600" fill="#f3efe6">Worldbuilding</text>
-<text class="serif" x="714" y="317" font-size="17" font-weight="500" fill="#b4b3c9">fluent in , shaky on Earth</text>
+<text class="serif" x="714" y="294" font-size="24" font-weight="600" fill="#f3efe6">Building prototypes</text>
+<text class="serif" x="714" y="317" font-size="17" font-weight="500" fill="#b4b3c9">Offline-first tools</text>
 <path d="M500 62 A128 128 0 0 0 500 318 Z" fill="url(#sunG)"/>
 <path d="M500 62 A128 128 0 0 1 500 318 Z" fill="url(#moonG)"/>
 <circle cx="500" cy="190" r="128" fill="none" stroke="#c4a050" stroke-width="2.4"/>

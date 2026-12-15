@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="t d">
-<title id="t">A POSTCARD FROM THE OTHER HALF Dear visitor, You have met the engineer. The rest of me lives on a corkboard: a working turntable, travel postcards, late-night writing, and an easter egg or two. Come w</title><desc id="d"></desc>
+<title id="t">A postcard from Deep Mittal inviting you to open his project desk.</title><desc id="d"></desc>
 <defs><clipPath id="card"><rect width="1000" height="330" rx="18"/></clipPath>
 <radialGradient id="paper" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#e8dfc8" stop-opacity="0"/><stop offset="1" stop-color="#b89b62" stop-opacity=".4"/></radialGradient>
 <linearGradient id="stamp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3c36d"/><stop offset="1" stop-color="#c4a050"/></linearGradient>
@@ -9,11 +9,11 @@
 <rect x=".75" y=".75" width="998.5" height="328.5" rx="17.25" fill="none" stroke="#8a7050" stroke-opacity=".5"/>
 <text class="mono" x="48" y="58" font-size="12" letter-spacing="3" fill="#8a7050">A POSTCARD FROM THE OTHER HALF</text>
 <text class="hand" x="48" y="100" font-size="30" font-weight="600" fill="#2a1e0e">Dear visitor,</text>
-<text class="hand" x="52" y="138" font-size="30" font-weight="600" fill="#2a1e0e">You have met the engineer. The rest of me</text>
-<text class="hand" x="52" y="176" font-size="30" font-weight="600" fill="#2a1e0e">lives on a corkboard: a working turntable,</text>
-<text class="hand" x="52" y="214" font-size="30" font-weight="600" fill="#2a1e0e">travel postcards, late-night writing, and</text>
-<text class="hand" x="52" y="252" font-size="30" font-weight="600" fill="#2a1e0e">an easter egg or two. Come wander.</text>
-<text class="hand" x="440" y="300" font-size="32" font-weight="600" fill="#5a4020">— </text>
+<text class="hand" x="52" y="138" font-size="30" font-weight="600" fill="#2a1e0e">You’ve met the analyst. Off the clock I</text>
+<text class="hand" x="52" y="176" font-size="30" font-weight="600" fill="#2a1e0e">write speculative fiction, sketch interfaces,</text>
+<text class="hand" x="52" y="214" font-size="30" font-weight="600" fill="#2a1e0e">and build tools to see which ideas work.</text>
+<text class="hand" x="52" y="252" font-size="30" font-weight="600" fill="#2a1e0e">Thanks for stopping by.</text>
+<text class="hand" x="440" y="300" font-size="32" font-weight="600" fill="#5a4020">— Deep</text>
 <line x1="610" y1="44" x2="610" y2="286" stroke="#8a7050" stroke-opacity=".6" stroke-dasharray="3 5"/>
 <g class="float">
   <rect x="826" y="36" width="122" height="146" fill="#f4ecd6" stroke="#8a7050" stroke-width="2" stroke-dasharray="3 3"/>
@@ -23,12 +23,12 @@
   <text class="mono" x="887" y="154" text-anchor="middle" font-size="11" letter-spacing="2" fill="#1a1814">PERSONAL</text></g>
 <g class="postmark" transform="rotate(-12 706 112)"><circle cx="706" cy="112" r="50" fill="none" stroke="#5a4020" stroke-opacity=".75" stroke-width="2"/><circle cx="706" cy="112" r="36" fill="none" stroke="#5a4020" stroke-opacity=".75" stroke-width="1.2"/>
   <path id="pm" d="M706 112 m-43 0 a43 43 0 1 1 86 0 a43 43 0 1 1 -86 0" fill="none"/>
-  <text class="mono" font-size="9" letter-spacing="2" fill="#5a4020" fill-opacity=".85"><textPath href="#pm">.COM · PERSONAL ·</textPath></text>
+  <text class="mono" font-size="9" letter-spacing="2" fill="#5a4020" fill-opacity=".85">DEEPMITTAL.NETLIFY.APP ·</text>
   <text class="mono" x="706" y="116" text-anchor="middle" font-size="11" fill="#5a4020">2026</text>
   <path d="M758 98 q14 -10 28 0 t28 0 t28 0 t28 0 M758 116 q14 -10 28 0 t28 0 t28 0 t28 0" fill="none" stroke="#5a4020" stroke-opacity=".6" stroke-width="2"/></g>
-<text class="hand" x="650" y="222" font-size="32" font-weight="600" fill="#2a1e0e">.com/personal</text>
+<text class="hand" x="650" y="222" font-size="32" font-weight="600" fill="#2a1e0e">deepmittal.netlify.app</text>
 <line x1="646" y1="230" x2="948" y2="230" stroke="#8a7050"/>
-<text class="hand" x="650" y="262" font-size="26" font-weight="600" fill="#5a4020">the other half of me</text>
+<text class="hand" x="650" y="262" font-size="26" font-weight="600" fill="#5a4020">my project desk</text>
 <line x1="646" y1="270" x2="948" y2="270" stroke="#8a7050"/>
 <text class="hand" x="650" y="298" font-size="24" font-weight="600" fill="#b5483a">→ click anywhere on this card</text>
 </svg>

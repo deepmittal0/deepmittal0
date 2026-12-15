@@ -8,7 +8,7 @@
 
 I’m Deep Mittal, a data and operations analyst and software builder in Bengaluru. My work ranges from tracing exceptions in an operations queue to building Voiceback, an offline captioning prototype that lets the speaker decide what gets shared. I like projects where I can make a messy workflow easier to understand, test and improve.
 
-<picture><source media="(max-width: 760px)" srcset="assets/ashzaeen-layout/daynight-m.svg"><img src="assets/ashzaeen-layout/daynight.svg" alt="Day shift and after hours" width="100%"/></picture>
+<picture><source media="(max-width: 760px)" srcset="assets/ashzaeen-layout/daynight-m.svg"><img src="assets/ashzaeen-layout/daynight.svg" alt="Deep Mittal: operations and data by day; writing, sketching and prototyping after hours." width="100%"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/ashzaeen-layout/sky-1-m-dark.svg"><source media="(max-width: 760px)" srcset="assets/ashzaeen-layout/sky-1-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/sky-1-dark.svg"><img src="assets/ashzaeen-layout/sky-1-light.svg" alt="Section break" width="100%"/></picture>
 
@@ -63,12 +63,12 @@ Outside work, I write speculative fiction, sketch interfaces, and build little p
 More notes and builds are on my project desk.
 
 <a href="https://deepmittal.netlify.app/">
-<picture><source media="(max-width: 760px)" srcset="assets/ashzaeen-layout/postcard-m.svg"><img src="assets/ashzaeen-layout/postcard.svg" alt="A POSTCARD FROM THE OTHER HALF Dear visitor, You have met the engineer. The rest of me lives on a corkboard: a working turntable, travel postcards, late-night writing, and an easter egg or two. Come w" width="100%"/></picture>
+<picture><source media="(max-width: 760px)" srcset="assets/ashzaeen-layout/postcard-m.svg"><img src="assets/ashzaeen-layout/postcard.svg" alt="A postcard from Deep Mittal inviting you to open his project desk." width="100%"/></picture>
 </a>
 
 <div align="center">
 
-<a href="https://deepmittal.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/btn-personal-dark.svg"><img src="assets/ashzaeen-layout/btn-personal-light.svg" alt="VISIT MY PROJECT DESK → DEEPMITTAL.NETLIFY.APP" height="40"/></picture></a>&nbsp;&nbsp;<a href="https://deepmittal.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/btn-pro-dark.svg"><img src="assets/ashzaeen-layout/btn-pro-light.svg" alt="SEE THE REPOSITORIES → GITHUB.COM/DEEPMITTAL0" height="40"/></picture></a>
+<a href="https://deepmittal.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/btn-personal-dark.svg"><img src="assets/ashzaeen-layout/btn-personal-light.svg" alt="VISIT MY PROJECT DESK → DEEPMITTAL.NETLIFY.APP" height="40"/></picture></a>&nbsp;&nbsp;<a href="https://github.com/deepmittal0?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/btn-pro-dark.svg"><img src="assets/ashzaeen-layout/btn-pro-light.svg" alt="SEE THE REPOSITORIES → GITHUB.COM/DEEPMITTAL0" height="40"/></picture></a>
 
 </div>
 
@@ -119,7 +119,7 @@ A project idea, a bug report or a good book recommendation: all welcome.
 
 <div align="center">
 
-<a href="https://deepmittal.netlify.app/" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-website-dark.svg"><img src="assets/ashzaeen-layout/hi-website-light.svg" alt="Website" width="64" height="64"/></picture></a>&nbsp;&nbsp;<a href="mailto:itsdeepmittal@gmail.com" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-email-dark.svg"><img src="assets/ashzaeen-layout/hi-email-light.svg" alt="Email" width="64" height="64"/></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/deepmittal0/" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-linkedin-dark.svg"><img src="assets/ashzaeen-layout/hi-linkedin-light.svg" alt="LinkedIn" width="64" height="64"/></picture></a>&nbsp;&nbsp;<a href="https://github.com/deepmittal0?tab=repositories" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-devpost-dark.svg"><img src="assets/ashzaeen-layout/hi-devpost-light.svg" alt="Devpost" width="64" height="64"/></picture></a>
+<a href="https://deepmittal.netlify.app/" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-website-dark.svg"><img src="assets/ashzaeen-layout/hi-website-light.svg" alt="Website" width="64" height="64"/></picture></a>&nbsp;&nbsp;<a href="mailto:itsdeepmittal@gmail.com" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-email-dark.svg"><img src="assets/ashzaeen-layout/hi-email-light.svg" alt="Email" width="64" height="64"/></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/deepmittal0/" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-linkedin-dark.svg"><img src="assets/ashzaeen-layout/hi-linkedin-light.svg" alt="LinkedIn" width="64" height="64"/></picture></a>&nbsp;&nbsp;<a href="https://github.com/deepmittal0?tab=repositories" ><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ashzaeen-layout/hi-devpost-dark.svg"><img src="assets/ashzaeen-layout/hi-devpost-light.svg" alt="Repositories" width="64" height="64"/></picture></a>
 
 </div>
 
