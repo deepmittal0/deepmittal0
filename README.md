@@ -60,12 +60,6 @@ Outside work, I write speculative fiction, sketch interfaces, and build little p
 
 </div>
 
-<div align="center">
-
-<img src="assets/ashzaeen-layout/off-clock-photo-1.svg" width="264" alt="A gold-faced hooded statue with a Bitcoin emblem. My PR reviewer. Still waiting on the first comment."/> <img src="assets/ashzaeen-layout/off-clock-photo-2.svg" width="264" alt="A man looking up at a suit of Iron Man armor. Me staring at the one feature held together by a TODO."/> <img src="assets/ashzaeen-layout/off-clock-photo-3.svg" width="264" alt="Two hands with computer vision tracking boxes and lines. It tracked every finger. Still can’t point me to the bug."/>
-
-</div>
-
 More notes and builds are on my project desk.
 
 <a href="https://deepmittal.netlify.app/">
